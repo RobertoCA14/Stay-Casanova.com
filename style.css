@@ -1,0 +1,32 @@
+/* HEADER arriba (translúcido, elegante y un poco más alto) */
+.custom-header {
+  position: relative;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 20px 0;               /* <--- un poquito más alto */
+  background: rgba(255, 255, 255, 0.50);  /* <--- translúcido suave */
+  backdrop-filter: blur(8px);    /* <--- efecto elegante tipo vidrio */
+  border-bottom: 1px solid rgba(255, 255, 255, 0.30);
+  box-shadow: none;
+  z-index: 1000;
+  transition: all 0.3s ease;
+}
+
+.custom-header.scrolled {
+  position: fixed;                       /* ahora flota */
+  top: 0;
+  left: 0;
+  width: 100%;
+  
+  background: rgba(255,255,255,0.55);    /* translúcido al bajar */
+  backdrop-filter: blur(10px);           /* efecto premium */
+  
+  border-bottom: 1px solid rgba(0,0,0,0.1);
+  padding: 12px 0;                       /* un poco más compacto al bajar */
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+
+
+
